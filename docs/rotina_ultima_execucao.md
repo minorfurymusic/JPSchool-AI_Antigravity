@@ -1,61 +1,98 @@
-# Rotina diária — rodada de 11/12/2026 14:30 (horário de Brasília)
+# Rotina diária — rodada de 12/12/2026 13:23 (horário de Brasília)
 
-Etapas com erro: 0. Saída literal de cada etapa abaixo.
+Etapas com erro: 3. Saída literal de cada etapa abaixo.
 
-## 1 documentos dos FIIs (FNET) — OK (213s)
+## 1 documentos dos FIIs (FNET) — OK (160s)
 
 ```
-período 07/12/2026 a 11/12/2026: 713 documentos listados, 713 novos; resultado: {'lido': 83, 'texto': 242, 'sem_texto': 13}
-fnet_documentos_2026-12.csv: 1013 -> 1146 linhas
-fnet_rendimentos_2026.csv: 503 -> 512 linhas
-textos de PDF guardados: 242 documentos
-pendências (PDF só imagem ou erro): 13 — ids 1403602, 1403604, 1403606, 1403608, 1403610, 1403612, 1403615, 1403620, 1403621, 1403625, 1403631, 1403635, 1403637
+período 08/12/2026 a 12/12/2026: 879 documentos listados, 879 novos; resultado: {'texto': 211, 'lido': 60}
+fnet_documentos_2026-12.csv: 1146 -> 1542 linhas
+fnet_rendimentos_2026.csv: 512 -> 539 linhas
+textos de PDF guardados: 211 documentos
 ```
 
 ## 2 rendimentos novos na base de preços — OK (0s)
 
 ```
-planilhas/rendimentos.csv: +7 avisos novos do FNET (data conhecida = dia da entrega; depois das 18h, pregão seguinte)
+planilhas/rendimentos.csv: +17 avisos novos do FNET (data conhecida = dia da entrega; depois das 18h, pregão seguinte)
 ```
 
 ## 3 preços dos FIIs (B3) — OK (4s)
 
 ```
-tabela ia até 09/12/2026; arquivos da B3 baixados: 1; sem arquivo (feriado ou ainda não publicado): 11/12 (404)
-planilhas/tecnico/b3_cotahist_fii_diario.csv: 4215 -> 4494 linhas; ia até 09/12/2026; pregões acrescentados: 10/12; 279 códigos
-acrescentados em planilhas/precos_2026.csv: 253 linhas, 1 pregões (10/12), 253 fundos; com negócio: 221
+tabela ia até 10/12/2026; arquivos da B3 baixados: 1; sem arquivo (feriado ou ainda não publicado): nenhum
+planilhas/tecnico/b3_cotahist_fii_diario.csv: 4494 -> 4773 linhas; ia até 10/12/2026; pregões acrescentados: 11/12; 279 códigos
+acrescentados em planilhas/precos_2026.csv: 253 linhas, 1 pregões (11/12), 253 fundos; com negócio: 220
 valor patrimonial novo da CVM aplicado: 0 linhas
-códigos negociados que não estão na tabela (não acrescentados): ['AFHF11', 'APTO11', 'ARXD11', 'BSLT11', 'BTCI11', 'BTHF11', 'BTHI11', 'CPSH11', 'CXTL11', 'DAYM11', 'EDGA11', 'FYTO11', 'GATT11', 'GSRF11', 'GZIT11', 'HCTR11', 'HUSC11', 'IBCR11', 'INHF11', 'JCCJ11', 'KNUQ11', 'LASC11', 'LMAI11', 'MAGM11', 'MCLO11', 'MCRE11', 'ONDA11', 'PCIP11', 'PLAG11', 'PMLL11', 'PMRL11', 'PQDP11', 'PSEC11', 'RBIC11', 'RBRY11', 'RECD11', 'RRES11', 'RSRV11', 'RTEL16', 'RZLC11', 'RZZR11', 'SEQR11', 'SMRE11', 'SNEL11', 'SPTW11', 'TRPL11', 'TRUE11', 'TRXF11', 'TVRI11', 'VIML11', 'VTOT11', 'VVMR11', 'XLPR11', 'XPML11', 'ZAGH11']
+códigos negociados que não estão na tabela (não acrescentados): ['AFHF11', 'APTO11', 'ARXD11', 'BSLT11', 'BTCI11', 'BTHF11', 'BTHI11', 'CPSH11', 'DAYM11', 'EDGA11', 'FAMB11', 'FYTO11', 'GATT11', 'GSRF11', 'GZIT11', 'HCTR11', 'HUSC11', 'IBCR11', 'INHF11', 'JCCJ11', 'KNUQ11', 'LASC11', 'LMAI11', 'MAGM11', 'MCLO11', 'MCRE11', 'ONDA11', 'PCIP11', 'PLAG11', 'PMLL11', 'PMRL11', 'PQDP11', 'PSEC11', 'RBIC11', 'RBRY11', 'RECD11', 'RRES11', 'RTEL16', 'RZLC11', 'RZZR11', 'SEQR11', 'SMRE11', 'SNEL11', 'SPTW11', 'TRUE11', 'TRXF11', 'TVRI11', 'VIML11', 'VTOT11', 'VVMR11', 'XPML11', 'ZAGH11']
 variação de mais de 25% no fechamento (conferir): []
 ```
 
-## 4 mercado de fundos e CDI — OK (3s)
+## 4 mercado de fundos e CDI — ERRO (1s)
 
 ```
-mercado.csv: +1 dias       data  selic_ano (%)  selic_liquida_ano (%)  indice_mercado  fundos_negociados  mediana_preco_sobre_valor_patrimonial
-10/12/2026          13.75                11.3438          1.6114                221                                 0.7687
-cdi.csv: +1 dias       data  cdi_ao_dia (%)  cdi_ao_ano (%)  indice_100_do_cdi  indice_105_do_cdi
-10/12/2026        0.050788           13.65           2.425447           2.535287
+Traceback (most recent call last):
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 455, in main
+    saida, status = f(), "OK"
+                    ^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 230, in etapa_mercado
+    return rodar(["estudos/atualizar_mercado_cdi.py"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 84, in rodar
+    raise RuntimeError(f"saiu com código {r.returncode}:\n{saida[-3000:]}")
+RuntimeError: saiu com código 1:
+Traceback (most recent call last):
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/atualizar_mercado_cdi.py", line 39, in <module>
+    selic = sgs(432, M["data"].max())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/atualizar_mercado_cdi.py", line 24, in sgs
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=10/12/2026
+
 ```
 
-## 5 dólar, IFIX e Ibovespa — OK (8s)
+## 5 dólar, IFIX e Ibovespa — ERRO (1s)
 
 ```
-indicadores_diarios.csv: 2494 -> 2495 linhas (dólar: Banco Central; IFIX e Ibovespa: B3, desde 2017); dias sem valor: {'dolar_ptax_venda (R$)': 0, 'ifix (pontos)': 26, 'ibovespa (pontos)': 26}
-últimos dias:
-      data  dolar_ptax_venda (R$)  ifix (pontos)  ibovespa (pontos)
-09/12/2026                 5.6853        3544.28          168112.33
-10/12/2026                 5.7344        3514.70          165566.43
-11/12/2026                 5.7407            NaN                NaN
+Traceback (most recent call last):
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 455, in main
+    saida, status = f(), "OK"
+                    ^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 332, in etapa_diarios
+    s = {"dolar_ptax_venda (R$)": sgs(1, ini), "ifix (pontos)": b3_historico("IFIX", anos),
+                                  ^^^^^^^^^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 292, in sgs
+    r = get(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{serie}/dados?formato=json&dataInicial={ini:%d/%m/%Y}"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 55, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/12/2026&dataFinal=12/12/2026
+
 ```
 
-## 6 IPCA e IGP-M — OK (2s)
+## 6 IPCA e IGP-M — ERRO (1s)
 
 ```
-indicadores_mensais.csv: 119 meses, último 11/2026
-    mes  ipca_mes (%)  igpm_mes (%)  ipca_12_meses (%)  igpm_12_meses (%)
-10/2026          0.14          1.47               4.63               5.25
-11/2026          0.36          1.24               4.82               6.26
+Traceback (most recent call last):
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 455, in main
+    saida, status = f(), "OK"
+                    ^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 352, in etapa_mensais
+    M = pd.DataFrame({"ipca_mes (%)": sgs(433, ini), "igpm_mes (%)": sgs(189, ini)}).sort_index()
+                                      ^^^^^^^^^^^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 292, in sgs
+    r = get(f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{serie}/dados?formato=json&dataInicial={ini:%d/%m/%Y}"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/JPSchool-AI_Antigravity/JPSchool-AI_Antigravity/estudos/rotina_diaria.py", line 55, in get
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/01/2015&dataFinal=12/12/2026
+
 ```
 
 ## 7 Boletim Focus — OK (0s)
@@ -74,23 +111,23 @@ focus.csv: 14803 -> 14803 linhas (desde 24/11/2026)
 ## 8 juros dos títulos públicos (ANBIMA) — OK (0s)
 
 ```
-titulos_publicos_anbima.csv: 900 -> 950 linhas
-arquivos da ANBIMA lidos: 1; sem arquivo: 11/12 (404)
-juro_real_10_anos.csv: 2472 -> 2473 linhas
-NTN-B (juro real, IPCA+) em 10/12/2026:
+titulos_publicos_anbima.csv: 950 -> 1000 linhas
+arquivos da ANBIMA lidos: 1; sem arquivo: nenhum
+juro_real_10_anos.csv: 2473 -> 2474 linhas
+NTN-B (juro real, IPCA+) em 11/12/2026:
       data titulo vencimento  taxa_indicativa (% ao ano)     pu (R$)
-10/12/2026  NTN-B 15/05/2027                      3.1440 4864.547810
-10/12/2026  NTN-B 15/08/2028                      7.0200 4805.899987
-10/12/2026  NTN-B 15/05/2029                      7.1700 4695.913778
-10/12/2026  NTN-B 15/08/2030                      7.3957 4680.945467
-10/12/2026  NTN-B 15/05/2031                      7.4811 4563.764704
-10/12/2026  NTN-B 15/08/2032                      7.5461 4559.236395
-10/12/2026  NTN-B 15/05/2033                      7.5500 4455.884685
-10/12/2026  NTN-B 15/05/2035                      7.5040 4389.697658
-10/12/2026  NTN-B 15/05/2037                      7.4056 4352.681366
-10/12/2026  NTN-B 15/08/2040                      7.2856 4378.788550
-10/12/2026  NTN-B 15/05/2045                      7.2475 4238.626380
-10/12/2026  NTN-B 15/08/2050                      7.2641 4233.662473
-10/12/2026  NTN-B 15/05/2055                      7.2400 4132.905206
-10/12/2026  NTN-B 15/08/2060                      7.2628 4157.337012
+11/12/2026  NTN-B 15/05/2027                      3.1160 4867.393365
+11/12/2026  NTN-B 15/08/2028                      6.9832 4811.488035
+11/12/2026  NTN-B 15/05/2029                      7.1319 4702.612704
+11/12/2026  NTN-B 15/08/2030                      7.3798 4686.164326
+11/12/2026  NTN-B 15/05/2031                      7.4700 4568.497373
+11/12/2026  NTN-B 15/08/2032                      7.5400 4563.373716
+11/12/2026  NTN-B 15/05/2033                      7.5553 4457.553426
+11/12/2026  NTN-B 15/05/2035                      7.5073 4391.601896
+11/12/2026  NTN-B 15/05/2037                      7.4090 4354.371580
+11/12/2026  NTN-B 15/08/2040                      7.2800 4383.609948
+11/12/2026  NTN-B 15/05/2045                      7.2465 4241.708573
+11/12/2026  NTN-B 15/08/2050                      7.2600 4238.246513
+11/12/2026  NTN-B 15/05/2055                      7.2400 4135.495629
+11/12/2026  NTN-B 15/08/2060                      7.2600 4161.377283
 ```
