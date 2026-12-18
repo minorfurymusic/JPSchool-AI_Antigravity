@@ -187,3 +187,11 @@ rodada;etapa;status;segundos;resumo
 17/12/2026 04:58;6 IPCA e IGP-M;OK;2;indicadores_mensais.csv: 119 meses, último 11/2026
 17/12/2026 04:58;7 Boletim Focus;OK;0;focus.csv: 14831 -> 14831 linhas (desde 01/12/2026)
 17/12/2026 04:58;8 juros dos títulos públicos (ANBIMA);OK;0;titulos_publicos_anbima.csv: 1100 -> 1150 linhas
+18/12/2026 04:39;1 documentos dos FIIs (FNET);OK;135;"período 13/12/2026 a 18/12/2026: 1464 documentos listados, 1464 novos; resultado: {'lido': 70, 'texto': 160}"
+18/12/2026 04:39;2 rendimentos novos na base de preços;OK;0;"planilhas/rendimentos.csv: +19 avisos novos do FNET (data conhecida = dia da entrega; depois das 18h, pregão seguinte)"
+18/12/2026 04:39;3 preços dos FIIs (B3);OK;4;"tabela ia até 16/12/2026; arquivos da B3 baixados: 1; sem arquivo (feriado ou ainda não publicado): 18/12 (404)"
+18/12/2026 04:39;4 mercado de fundos e CDI;OK;2;mercado.csv: +1 dias       data  selic_ano (%)  selic_liquida_ano (%)  indice_mercado  fundos_negociados  mediana_preco_sobre_valor_patrimonial
+18/12/2026 04:39;5 dólar, IFIX e Ibovespa;OK;7;"indicadores_diarios.csv: 2498 -> 2499 linhas (dólar: Banco Central; IFIX e Ibovespa: B3, desde 2017); dias sem valor: {'dolar_ptax_venda (R$)': 0, 'ifix (pontos)': 25, 'ibovespa (pontos)': 25}"
+18/12/2026 04:39;6 IPCA e IGP-M;OK;1;indicadores_mensais.csv: 119 meses, último 11/2026
+18/12/2026 04:39;7 Boletim Focus;OK;1;focus.csv: 14831 -> 14831 linhas (desde 01/12/2026)
+18/12/2026 04:39;8 juros dos títulos públicos (ANBIMA);OK;0;titulos_publicos_anbima.csv: 1150 -> 1200 linhas
