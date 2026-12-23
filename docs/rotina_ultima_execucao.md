@@ -1,51 +1,51 @@
-# Rotina diária — rodada de 22/12/2026 05:21 (horário de Brasília)
+# Rotina diária — rodada de 23/12/2026 05:12 (horário de Brasília)
 
 Etapas com erro: 0. Saída literal de cada etapa abaixo.
 
-## 1 documentos dos FIIs (FNET) — OK (179s)
+## 1 documentos dos FIIs (FNET) — OK (155s)
 
 ```
-período 15/12/2026 a 22/12/2026: 1102 documentos listados, 1102 novos; resultado: {'lido': 61, 'texto': 226}
-fnet_documentos_2026-12.csv: 3153 -> 3260 linhas
-fnet_rendimentos_2026.csv: 643 -> 650 linhas
-textos de PDF guardados: 226 documentos
+período 18/12/2026 a 23/12/2026: 343 documentos listados, 343 novos; resultado: {'texto': 179, 'lido': 21}
+fnet_documentos_2026-12.csv: 3260 -> 3349 linhas
+fnet_rendimentos_2026.csv: 650 -> 654 linhas
+textos de PDF guardados: 179 documentos
 ```
 
 ## 2 rendimentos novos na base de preços — OK (0s)
 
 ```
-planilhas/rendimentos.csv: +5 avisos novos do FNET (data conhecida = dia da entrega; depois das 18h, pregão seguinte)
+nada novo: os 470 avisos do FNET já estão em planilhas/rendimentos.csv
 ```
 
-## 3 preços dos FIIs (B3) — OK (2s)
+## 3 preços dos FIIs (B3) — OK (3s)
 
 ```
-tabela ia até 18/12/2026; arquivos da B3 baixados: 1; sem arquivo (feriado ou ainda não publicado): 22/12 (404)
-planilhas/tecnico/b3_cotahist_fii_diario.csv: 6152 -> 6435 linhas; ia até 18/12/2026; pregões acrescentados: 21/12; 283 códigos
-acrescentados em planilhas/precos_2026.csv: 253 linhas, 1 pregões (21/12), 253 fundos; com negócio: 219
+tabela ia até 21/12/2026; arquivos da B3 baixados: 1; sem arquivo (feriado ou ainda não publicado): 23/12 (404)
+planilhas/tecnico/b3_cotahist_fii_diario.csv: 6435 -> 6710 linhas; ia até 21/12/2026; pregões acrescentados: 22/12; 275 códigos
+acrescentados em planilhas/precos_2026.csv: 253 linhas, 1 pregões (22/12), 253 fundos; com negócio: 215
 valor patrimonial novo da CVM aplicado: 0 linhas
-códigos negociados que não estão na tabela (não acrescentados): ['AFHF11', 'APTO11', 'ARXD11', 'BINR11', 'BTCI11', 'BTHF11', 'BTHI11', 'CPHG11', 'CPSH11', 'CXTL11', 'DAMT11', 'DAYM11', 'EDGA11', 'FAMB11', 'FYTO11', 'GARE12', 'GATT11', 'GSRF11', 'GZIT11', 'HCTR11', 'HUSC11', 'IBCR11', 'INHF11', 'JCCJ11', 'KNUQ11', 'LASC11', 'LMAI11', 'LRDI11', 'LSII11', 'MAGM11', 'MCLO11', 'MCRE11', 'ONDA11', 'PCIP11', 'PLAG11', 'PMLL11', 'PMRL11', 'PQDP11', 'PSEC11', 'RBIC11', 'RBRY11', 'RSRV11', 'RTEL16', 'RZLC11', 'RZZR11', 'SMRE11', 'SNEL11', 'SPTW11', 'STAY11', 'TRUE11', 'TRXF11', 'TVRI11', 'VCTH11', 'VIML11', 'VTOT11', 'XLPR11', 'XPML11', 'ZAGH11']
+códigos negociados que não estão na tabela (não acrescentados): ['AFHF11', 'APTO11', 'ARXD11', 'BPMW16', 'BSLT11', 'BTCI11', 'BTHF11', 'BTHI11', 'CPHG11', 'CPSH11', 'CXTL11', 'DAMT11', 'DAYM11', 'EDGA11', 'FAMB11', 'FYTO11', 'GARE12', 'GATT11', 'GSRF11', 'GZIT11', 'HCTR11', 'HUSC11', 'IBCR11', 'INHF11', 'JCCJ11', 'KNUQ11', 'LRDI11', 'LSII11', 'MAGM11', 'MCLO11', 'MCRE11', 'ONDA11', 'PCIP11', 'PLAG11', 'PMLL11', 'PMRL11', 'PQDP11', 'PSEC11', 'RBIC11', 'RBRY11', 'RECD11', 'RSRV11', 'RZLC11', 'RZZR11', 'SMRE11', 'SNEL11', 'SPTW11', 'STAY11', 'TRUE11', 'TRXF11', 'TSNC11', 'TVRI11', 'VIML11', 'VTOT11', 'VVMR11', 'XLPR11', 'XPML11', 'ZAGH11']
 variação de mais de 25% no fechamento (conferir): []
 ```
 
-## 4 mercado de fundos e CDI — OK (1s)
+## 4 mercado de fundos e CDI — OK (2s)
 
 ```
 mercado.csv: +1 dias       data  selic_ano (%)  selic_liquida_ano (%)  indice_mercado  fundos_negociados  mediana_preco_sobre_valor_patrimonial
-21/12/2026          13.75                11.3438          1.6238                219                                 0.7593
+22/12/2026          13.75                11.3438          1.6247                215                                 0.7611
 cdi.csv: +1 dias       data  cdi_ao_dia (%)  cdi_ao_ano (%)  indice_100_do_cdi  indice_105_do_cdi
-18/12/2026        0.050788           13.65           2.432847           2.543409
+21/12/2026        0.050788           13.65           2.434083           2.544766
 ```
 
-## 5 dólar, IFIX e Ibovespa — OK (5s)
+## 5 dólar, IFIX e Ibovespa — OK (7s)
 
 ```
-indicadores_diarios.csv: 2500 -> 2501 linhas (dólar: Banco Central; IFIX e Ibovespa: B3, desde 2017); dias sem valor: {'dolar_ptax_venda (R$)': 0, 'ifix (pontos)': 25, 'ibovespa (pontos)': 25}
+indicadores_diarios.csv: 2501 -> 2502 linhas (dólar: Banco Central; IFIX e Ibovespa: B3, desde 2017); dias sem valor: {'dolar_ptax_venda (R$)': 0, 'ifix (pontos)': 25, 'ibovespa (pontos)': 25}
 últimos dias:
       data  dolar_ptax_venda (R$)  ifix (pontos)  ibovespa (pontos)
-17/12/2026                 5.7256        3425.42          165026.19
 18/12/2026                 5.6807        3468.77          165061.41
 21/12/2026                 5.6759        3548.22          167388.40
+22/12/2026                 5.6635        3561.16          165944.87
 ```
 
 ## 6 IPCA e IGP-M — OK (1s)
@@ -60,7 +60,7 @@ indicadores_mensais.csv: 119 meses, último 11/2026
 ## 7 Boletim Focus — OK (1s)
 
 ```
-focus.csv: 14831 -> 14856 linhas (desde 01/12/2026)
+focus.csv: 14856 -> 14856 linhas (desde 08/12/2026)
       data indicador  ano_referencia  mediana
 17/12/2026     Selic            2027  13.0000
 18/12/2026    Câmbio            2026   5.6800
@@ -73,23 +73,23 @@ focus.csv: 14831 -> 14856 linhas (desde 01/12/2026)
 ## 8 juros dos títulos públicos (ANBIMA) — OK (0s)
 
 ```
-titulos_publicos_anbima.csv: 1250 -> 1300 linhas
-arquivos da ANBIMA lidos: 1; sem arquivo: 22/12 (404)
-juro_real_10_anos.csv: 2479 -> 2480 linhas
-NTN-B (juro real, IPCA+) em 21/12/2026:
+titulos_publicos_anbima.csv: 1300 -> 1350 linhas
+arquivos da ANBIMA lidos: 1; sem arquivo: 23/12 (404)
+juro_real_10_anos.csv: 2480 -> 2481 linhas
+NTN-B (juro real, IPCA+) em 22/12/2026:
       data titulo vencimento  taxa_indicativa (% ao ano)     pu (R$)
-21/12/2026  NTN-B 15/05/2027                      2.8000 4885.804624
-21/12/2026  NTN-B 15/08/2028                      6.7966 4841.247483
-21/12/2026  NTN-B 15/05/2029                      6.9613 4735.832044
-21/12/2026  NTN-B 15/08/2030                      7.1600 4734.018672
-21/12/2026  NTN-B 15/05/2031                      7.2429 4622.400348
-21/12/2026  NTN-B 15/08/2032                      7.3975 4608.469046
-21/12/2026  NTN-B 15/05/2033                      7.4004 4507.879671
-21/12/2026  NTN-B 15/05/2035                      7.3916 4438.539780
-21/12/2026  NTN-B 15/05/2037                      7.3406 4391.219406
-21/12/2026  NTN-B 15/08/2040                      7.2600 4406.455568
-21/12/2026  NTN-B 15/05/2045                      7.2200 4268.015650
-21/12/2026  NTN-B 15/08/2050                      7.2168 4273.561306
-21/12/2026  NTN-B 15/05/2055                      7.1800 4180.043122
-21/12/2026  NTN-B 15/08/2060                      7.2100 4201.813180
+22/12/2026  NTN-B 15/05/2027                      2.7500 4889.076358
+22/12/2026  NTN-B 15/08/2028                      6.7431 4848.078025
+22/12/2026  NTN-B 15/05/2029                      6.9023 4744.687170
+22/12/2026  NTN-B 15/08/2030                      7.1000 4745.651780
+22/12/2026  NTN-B 15/05/2031                      7.1874 4634.649622
+22/12/2026  NTN-B 15/08/2032                      7.3500 4621.125883
+22/12/2026  NTN-B 15/05/2033                      7.3653 4518.666045
+22/12/2026  NTN-B 15/05/2035                      7.3552 4451.335294
+22/12/2026  NTN-B 15/05/2037                      7.3390 4394.581661
+22/12/2026  NTN-B 15/08/2040                      7.2548 4411.243983
+22/12/2026  NTN-B 15/05/2045                      7.2200 4270.775623
+22/12/2026  NTN-B 15/08/2050                      7.2191 4275.233946
+22/12/2026  NTN-B 15/05/2055                      7.1800 4182.741746
+22/12/2026  NTN-B 15/08/2060                      7.2072 4205.983572
 ```
