@@ -1,13 +1,13 @@
-# Rotina diária — rodada de 01/01/2027 06:10 (horário de Brasília)
+# Rotina diária — rodada de 02/01/2027 05:44 (horário de Brasília)
 
 Etapas com erro: 1. Saída literal de cada etapa abaixo.
 
-## 1 documentos dos FIIs (FNET) — OK (198s)
+## 1 documentos dos FIIs (FNET) — OK (215s)
 
 ```
-período 27/12/2026 a 01/01/2027: 722 documentos listados, 722 novos; resultado: {'texto': 320, 'lido': 226}
-fnet_documentos_2026-12.csv: 4168 -> 4201 linhas
-fnet_rendimentos_2026.csv: 917 -> 918 linhas
+período 28/12/2026 a 02/01/2027: 722 documentos listados, 722 novos; resultado: {'texto': 320, 'lido': 226}
+fnet_documentos_2026-12.csv: 4201 -> 4201 linhas
+fnet_rendimentos_2026.csv: 918 -> 918 linhas
 textos de PDF guardados: 320 documentos
 ```
 
@@ -17,7 +17,7 @@ textos de PDF guardados: 320 documentos
 nada novo: os 696 avisos do FNET já estão em planilhas/rendimentos.csv
 ```
 
-## 3 preços dos FIIs (B3) — OK (0s)
+## 3 preços dos FIIs (B3) — OK (1s)
 
 ```
 tabela ia até 30/12/2026; arquivos da B3 baixados: 0; sem arquivo (feriado ou ainda não publicado): 31/12 (404), 01/01 (404)
@@ -29,7 +29,7 @@ tabela ia até 30/12/2026; arquivos da B3 baixados: 0; sem arquivo (feriado ou a
 nada novo: mercado.csv já vai até 30/12/2026 (preços até 30/12/2026)
 ```
 
-## 5 dólar, IFIX e Ibovespa — ERRO (0s)
+## 5 dólar, IFIX e Ibovespa — ERRO (1s)
 
 ```
 Traceback (most recent call last):
@@ -50,7 +50,7 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://sist
 
 ```
 
-## 6 IPCA e IGP-M — OK (1s)
+## 6 IPCA e IGP-M — OK (2s)
 
 ```
 indicadores_mensais.csv: 120 meses, último 12/2026
@@ -75,23 +75,5 @@ focus.csv: 14876 -> 14876 linhas (desde 14/12/2026)
 ## 8 juros dos títulos públicos (ANBIMA) — OK (0s)
 
 ```
-titulos_publicos_anbima.csv: 1600 -> 1650 linhas
-arquivos da ANBIMA lidos: 1; sem arquivo: 01/01 (404)
-juro_real_10_anos.csv: 2486 -> 2487 linhas
-NTN-B (juro real, IPCA+) em 31/12/2026:
-      data titulo vencimento  taxa_indicativa (% ao ano)     pu (R$)
-31/12/2026  NTN-B 15/05/2027                      2.5308 4905.399861
-31/12/2026  NTN-B 15/08/2028                      6.5905 4875.550426
-31/12/2026  NTN-B 15/05/2029                      6.8126 4770.134991
-31/12/2026  NTN-B 15/08/2030                      6.9705 4781.006378
-31/12/2026  NTN-B 15/05/2031                      7.0901 4667.426584
-31/12/2026  NTN-B 15/08/2032                      7.2777 4652.487441
-31/12/2026  NTN-B 15/05/2033                      7.3297 4542.917703
-31/12/2026  NTN-B 15/05/2035                      7.3739 4462.293455
-31/12/2026  NTN-B 15/05/2037                      7.3860 4395.670746
-31/12/2026  NTN-B 15/08/2040                      7.3396 4395.656322
-31/12/2026  NTN-B 15/05/2045                      7.2900 4255.939038
-31/12/2026  NTN-B 15/08/2050                      7.2703 4266.291138
-31/12/2026  NTN-B 15/05/2055                      7.2072 4183.964780
-31/12/2026  NTN-B 15/08/2060                      7.2552 4196.153620
+arquivos da ANBIMA lidos: 0; sem arquivo: 01/01 (404)
 ```

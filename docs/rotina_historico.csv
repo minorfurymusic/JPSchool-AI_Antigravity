@@ -275,3 +275,11 @@ rodada;etapa;status;segundos;resumo
 01/01/2027 06:10;6 IPCA e IGP-M;OK;1;indicadores_mensais.csv: 120 meses, último 12/2026
 01/01/2027 06:10;7 Boletim Focus;OK;1;focus.csv: 14876 -> 14876 linhas (desde 14/12/2026)
 01/01/2027 06:10;8 juros dos títulos públicos (ANBIMA);OK;0;titulos_publicos_anbima.csv: 1600 -> 1650 linhas
+02/01/2027 05:44;1 documentos dos FIIs (FNET);OK;215;"período 28/12/2026 a 02/01/2027: 722 documentos listados, 722 novos; resultado: {'texto': 320, 'lido': 226}"
+02/01/2027 05:44;2 rendimentos novos na base de preços;OK;0;nada novo: os 696 avisos do FNET já estão em planilhas/rendimentos.csv
+02/01/2027 05:44;3 preços dos FIIs (B3);OK;1;"tabela ia até 30/12/2026; arquivos da B3 baixados: 0; sem arquivo (feriado ou ainda não publicado): 31/12 (404), 01/01 (404)"
+02/01/2027 05:44;4 mercado de fundos e CDI;OK;0;nada novo: mercado.csv já vai até 30/12/2026 (preços até 30/12/2026)
+02/01/2027 05:44;5 dólar, IFIX e Ibovespa;ERRO;1;Traceback (most recent call last):
+02/01/2027 05:44;6 IPCA e IGP-M;OK;2;indicadores_mensais.csv: 120 meses, último 12/2026
+02/01/2027 05:44;7 Boletim Focus;OK;1;focus.csv: 14876 -> 14876 linhas (desde 14/12/2026)
+02/01/2027 05:44;8 juros dos títulos públicos (ANBIMA);OK;0;"arquivos da ANBIMA lidos: 0; sem arquivo: 01/01 (404)"
